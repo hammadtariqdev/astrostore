@@ -39,3 +39,27 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# cloudflare / opennext
+.open-next
+.wrangler
+.dev.vars
+.env*.local
+# Private project reference documents
+/docs/
+!.env.example
+
+
+/01-astro-living-commands.md
+/02-astro-living-files-and-config.md
+/02-astro-living-files-and-config (1).md
+/03-astro-living-important-dates-costs-decisions.md
+/astro-store-command-reference.md
+/astro_butterfly_wall_shelves_poster_correct_logo.png
+/astro_butterfly_wall_shelves_poster_correct_logo (1).png
+# Bun is the only package manager
+/package-lock.json
+/02-astro-living-files-and-config (1).md
+
+# Generated Cloudflare environment types
+/cloudflare-env.d.ts
