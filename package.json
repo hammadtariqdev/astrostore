@@ -17,7 +17,9 @@
     "db:migrate:remote": "wrangler d1 migrations apply store-db --remote",
     "db:seed:generate": "tsx scripts/generate-seed.ts",
     "db:seed:local": "bun run db:seed:generate && wrangler d1 execute store-db --local --file=scripts/seed.sql",
-    "db:seed:remote": "bun run db:seed:generate && wrangler d1 execute store-db --remote --file=scripts/seed.sql"
+    "db:seed:remote": "bun run db:seed:generate && wrangler d1 execute store-db --remote --file=scripts/seed.sql",
+    "build:staging": "wrangler types --config=wrangler.staging.jsonc --env-interface=CloudflareEnv cloudflare-env.d.ts && opennextjs-cloudflare build --config=wrangler.staging.jsonc",
+    "deploy:staging": "wrangler types --config=wrangler.staging.jsonc --env-interface=CloudflareEnv cloudflare-env.d.ts && opennextjs-cloudflare build --config=wrangler.staging.jsonc && opennextjs-cloudflare deploy --config=wrangler.staging.jsonc"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.3.0",

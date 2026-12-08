@@ -3,29 +3,29 @@
   "name": "staging",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-11-01",
-  "compatibility_flags": [
-    "nodejs_compat",
-    "global_fetch_strictly_public"
-  ],
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": {
     "directory": ".open-next/assets",
-    "binding": "ASSETS"
+    "binding": "ASSETS",
   },
   "observability": {
-    "enabled": true
+    "enabled": true,
+  },
+  "secrets": {
+    "required": ["ADMIN_PASSWORD", "AUTH_SECRET"],
   },
   "d1_databases": [
     {
       "binding": "DB",
       "database_name": "storedb-staging",
       "database_id": "45e6ff7c-8aa9-430d-8f44-6d010be90274",
-      "migrations_dir": "drizzle"
-    }
+      "migrations_dir": "drizzle",
+    },
   ],
   "r2_buckets": [
     {
       "binding": "PRODUCT_IMAGES",
-      "bucket_name": "storeimages-staging"
-    }
-  ]
+      "bucket_name": "storeimages-staging",
+    },
+  ],
 }
